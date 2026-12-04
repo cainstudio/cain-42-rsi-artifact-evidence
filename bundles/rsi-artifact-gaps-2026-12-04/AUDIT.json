@@ -1,0 +1,30 @@
+{
+ "schema": "cain42.rsi.artifact_gap_docket.v1",
+ "date": "2026-12-04",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "method": "hashed every metadata file (<1MB, json/jsonl/md/txt/sarif/csv) in 658 published bundles; a study is a duplicate if any of its files matches a published file",
+ "artifact_studies_checked": 100,
+ "matched_to_published": 96,
+ "unmatched": [
+  "ksr9r",
+  "rsi_phase",
+  "rsi_rep",
+  "rsi_sel"
+ ],
+ "published_here": [
+  "ksr9r",
+  "rsi_phase",
+  "rsi_sel"
+ ],
+ "excluded": [
+  {
+   "study": "rsi_rep",
+   "reason": "its verifier passes, but the engine's solver composed only library items and excluded the six primitives, so depth-3 chunk arms could not reach depth-4 targets; the representation comparison is invalid. Preserved, not presented as evidence."
+  }
+ ],
+ "findings": {
+  "ksr9r": "INCONCLUSIVE (its own final report); verifier PASS",
+  "rsi_phase": "RSI-PD-1 phase diagram; verifier PASS",
+  "rsi_sel": "RSI-SEL-1 selection under matched admission; verifier PASS"
+ }
+}

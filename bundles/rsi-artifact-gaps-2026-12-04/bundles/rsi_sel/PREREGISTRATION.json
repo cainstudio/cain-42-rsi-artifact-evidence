@@ -1,0 +1,67 @@
+{
+ "schema": "cain42.rsi_sel.prereg.v1",
+ "study": "RSI-SEL-1",
+ "title": "Selection under a matched admission budget",
+ "frozen_at": "2026-12-04T13:19:06.330857Z",
+ "salt_commitment": "860008ddad48ab3a269e7333c3fac57518b5ccfe8018015b87577d0dfc97a2fa",
+ "design": {
+  "substrate": "6 permutations on 16 points; depth-3 targets; capacity 12/24",
+  "dev_n": 8,
+  "val_n": 16,
+  "sealed_n": 12,
+  "generations": 3,
+  "K": 4,
+  "pool": 32,
+  "seeds": 20,
+  "arms": [
+   "RANDOM",
+   "DEV",
+   "HELDOUT",
+   "PAIRED",
+   "VOI",
+   "ORACLE"
+  ],
+  "campaigns": 40,
+  "generation_rows": 720,
+  "sealed_evaluations": 8640
+ },
+ "hypotheses": {
+  "H1_heldout_beats_random": {
+   "cell": "cap24",
+   "sesoi_tasks": 0.5
+  },
+  "H2_paired_beats_dev": {
+   "cell": "cap24",
+   "sesoi_tasks": 0.5
+  },
+  "H3_voi_beats_random": {
+   "cell": "cap24",
+   "sesoi_tasks": 0.5
+  },
+  "H4_heldout_beats_dev": {
+   "cell": "cap24",
+   "sesoi_tasks": 0.5
+  },
+  "H5_oracle_bound": {
+   "cell": "all"
+  },
+  "H6_any_selector_beats_random": {
+   "cell": "cap24"
+  }
+ },
+ "falsifiers": {
+  "H1": "HELDOUT <= RANDOM",
+  "H2": "PAIRED <= DEV",
+  "H3": "VOI <= RANDOM",
+  "H4": "HELDOUT <= DEV",
+  "H5": "ORACLE < any",
+  "H6": "no selector > RANDOM -> representation bottleneck"
+ },
+ "prediction": "a held-out selector beats random; if it does not, the ceiling is the representation, not the selection.",
+ "honesty": [
+  "constructed substrate",
+  "deterministic",
+  "same team",
+  "0 external attestations"
+ ]
+}

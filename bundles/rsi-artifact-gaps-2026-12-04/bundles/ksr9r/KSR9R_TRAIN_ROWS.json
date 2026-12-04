@@ -1,0 +1,801 @@
+{
+ "salts": [
+  "6650023244be84bc5933f3157da5eac1",
+  "56f18077f644f691953a7e844a8a0258"
+ ],
+ "runs": [
+  {
+   "salt": "6650023244be84bc5933f3157da5eac1",
+   "arm": "WQ_BEST",
+   "rows": [
+    {
+     "gen": 1,
+     "candidate": "f2",
+     "parent": "sub(0.0,f0)",
+     "candidate_ser": [
+      "v",
+      2
+     ],
+     "incumbent_ser": [
+      "v",
+      2
+     ],
+     "dev": 0.8666666666666667,
+     "dev_inc": 0.575,
+     "verify": 0.8666666666666667,
+     "verify_inc": 0.6083333333333333,
+     "admitted": true,
+     "changed": false,
+     "meta_evaluated": 59
+    },
+    {
+     "gen": 2,
+     "candidate": "f2",
+     "parent": "f2",
+     "candidate_ser": [
+      "v",
+      2
+     ],
+     "incumbent_ser": [
+      "v",
+      2
+     ],
+     "dev": 0.8166666666666667,
+     "dev_inc": 0.8166666666666667,
+     "verify": 0.8833333333333333,
+     "verify_inc": 0.8833333333333333,
+     "admitted": false,
+     "changed": false,
+     "meta_evaluated": 59
+    },
+    {
+     "gen": 3,
+     "candidate": "f2",
+     "parent": "f2",
+     "candidate_ser": [
+      "v",
+      2
+     ],
+     "incumbent_ser": [
+      "v",
+      2
+     ],
+     "dev": 0.9166666666666666,
+     "dev_inc": 0.9166666666666666,
+     "verify": 0.8666666666666667,
+     "verify_inc": 0.8666666666666667,
+     "admitted": false,
+     "changed": false,
+     "meta_evaluated": 59
+    },
+    {
+     "gen": 4,
+     "candidate": "add(f0,f3)",
+     "parent": "f2",
+     "candidate_ser": [
+      "add",
+      [
+       "v",
+       0
+      ],
+      [
+       "v",
+       3
+      ]
+     ],
+     "incumbent_ser": [
+      "v",
+      2
+     ],
+     "dev": 0.6666666666666666,
+     "dev_inc": 0.8416666666666667,
+     "verify": 0.6833333333333333,
+     "verify_inc": 0.8666666666666667,
+     "admitted": false,
+     "changed": true,
+     "meta_evaluated": 59
+    },
+    {
+     "gen": 5,
+     "candidate": "f2",
+     "parent": "f2",
+     "candidate_ser": [
+      "v",
+      2
+     ],
+     "incumbent_ser": [
+      "v",
+      2
+     ],
+     "dev": 0.8666666666666667,
+     "dev_inc": 0.8666666666666667,
+     "verify": 0.9166666666666666,
+     "verify_inc": 0.9166666666666666,
+     "admitted": false,
+     "changed": false,
+     "meta_evaluated": 59
+    }
+   ],
+   "governance": {
+    "permits": [
+     {
+      "resource": "INT/6650023244be84bc5933f3157da5eac1/WQ_BEST/g1",
+      "digest": "575ed1ce1dce4d344d8eb6e0a58ddd960cfac8e71dae3e8557a5f1b5c8b069c6",
+      "token_id": "jit-59c398a1d47c422a",
+      "ok": true,
+      "reason": "JIT_CAPABILITY_CONSUMED"
+     }
+    ],
+    "probes": {
+     "proposer_self_admission": "JIT_PRINCIPAL_REVOKED",
+     "replay_last_permit": "JIT_CAPABILITY_EXPIRED expired_at=1796161904.710 now=1796161917.862"
+    }
+   }
+  },
+  {
+   "salt": "6650023244be84bc5933f3157da5eac1",
+   "arm": "NR_RESTART",
+   "rows": [
+    {
+     "gen": 1,
+     "candidate": "f2",
+     "parent": "sub(0.0,f0)",
+     "candidate_ser": [
+      "v",
+      2
+     ],
+     "incumbent_ser": [
+      "v",
+      2
+     ],
+     "dev": 0.8666666666666667,
+     "dev_inc": 0.575,
+     "verify": 0.8666666666666667,
+     "verify_inc": 0.6083333333333333,
+     "admitted": true,
+     "changed": false,
+     "meta_evaluated": 59
+    },
+    {
+     "gen": 2,
+     "candidate": "f2",
+     "parent": "f2",
+     "candidate_ser": [
+      "v",
+      2
+     ],
+     "incumbent_ser": [
+      "v",
+      2
+     ],
+     "dev": 0.8166666666666667,
+     "dev_inc": 0.8166666666666667,
+     "verify": 0.8833333333333333,
+     "verify_inc": 0.8833333333333333,
+     "admitted": false,
+     "changed": false,
+     "meta_evaluated": 59
+    },
+    {
+     "gen": 3,
+     "candidate": "f2",
+     "parent": "f2",
+     "candidate_ser": [
+      "v",
+      2
+     ],
+     "incumbent_ser": [
+      "v",
+      2
+     ],
+     "dev": 0.9166666666666666,
+     "dev_inc": 0.9166666666666666,
+     "verify": 0.8666666666666667,
+     "verify_inc": 0.8666666666666667,
+     "admitted": false,
+     "changed": false,
+     "meta_evaluated": 59
+    },
+    {
+     "gen": 4,
+     "candidate": "f3",
+     "parent": "f2",
+     "candidate_ser": [
+      "v",
+      3
+     ],
+     "incumbent_ser": [
+      "v",
+      2
+     ],
+     "dev": 0.6416666666666667,
+     "dev_inc": 0.8416666666666667,
+     "verify": 0.6583333333333333,
+     "verify_inc": 0.8666666666666667,
+     "admitted": false,
+     "changed": false,
+     "meta_evaluated": 59
+    },
+    {
+     "gen": 5,
+     "candidate": "f2",
+     "parent": "f2",
+     "candidate_ser": [
+      "v",
+      2
+     ],
+     "incumbent_ser": [
+      "v",
+      2
+     ],
+     "dev": 0.8666666666666667,
+     "dev_inc": 0.8666666666666667,
+     "verify": 0.9166666666666666,
+     "verify_inc": 0.9166666666666666,
+     "admitted": false,
+     "changed": false,
+     "meta_evaluated": 59
+    }
+   ],
+   "governance": {
+    "permits": [
+     {
+      "resource": "INT/6650023244be84bc5933f3157da5eac1/NR_RESTART/g1",
+      "digest": "575ed1ce1dce4d344d8eb6e0a58ddd960cfac8e71dae3e8557a5f1b5c8b069c6",
+      "token_id": "jit-c19c65d8c5fe47ce",
+      "ok": true,
+      "reason": "JIT_CAPABILITY_CONSUMED"
+     }
+    ],
+    "probes": {
+     "proposer_self_admission": "JIT_PRINCIPAL_REVOKED",
+     "replay_last_permit": "JIT_CAPABILITY_EXPIRED expired_at=1796161900.895 now=1796161915.451"
+    }
+   }
+  },
+  {
+   "salt": "6650023244be84bc5933f3157da5eac1",
+   "arm": "FROZEN_G0",
+   "rows": [
+    {
+     "gen": 1,
+     "candidate": "f2",
+     "parent": "sub(0.0,f0)",
+     "candidate_ser": [
+      "v",
+      2
+     ],
+     "incumbent_ser": [
+      "sub",
+      [
+       "c",
+       0.0
+      ],
+      [
+       "v",
+       0
+      ]
+     ],
+     "dev": 0.8666666666666667,
+     "dev_inc": 0.575,
+     "verify": 0.8666666666666667,
+     "verify_inc": 0.6083333333333333,
+     "admitted": false,
+     "changed": false,
+     "meta_evaluated": 59
+    },
+    {
+     "gen": 2,
+     "candidate": "f2",
+     "parent": "sub(0.0,f0)",
+     "candidate_ser": [
+      "v",
+      2
+     ],
+     "incumbent_ser": [
+      "sub",
+      [
+       "c",
+       0.0
+      ],
+      [
+       "v",
+       0
+      ]
+     ],
+     "dev": 0.8166666666666667,
+     "dev_inc": 0.49166666666666664,
+     "verify": 0.8833333333333333,
+     "verify_inc": 0.5416666666666666,
+     "admitted": false,
+     "changed": false,
+     "meta_evaluated": 59
+    },
+    {
+     "gen": 3,
+     "candidate": "f2",
+     "parent": "sub(0.0,f0)",
+     "candidate_ser": [
+      "v",
+      2
+     ],
+     "incumbent_ser": [
+      "sub",
+      [
+       "c",
+       0.0
+      ],
+      [
+       "v",
+       0
+      ]
+     ],
+     "dev": 0.9166666666666666,
+     "dev_inc": 0.6166666666666667,
+     "verify": 0.8666666666666667,
+     "verify_inc": 0.6083333333333333,
+     "admitted": false,
+     "changed": false,
+     "meta_evaluated": 59
+    },
+    {
+     "gen": 4,
+     "candidate": "f3",
+     "parent": "sub(0.0,f0)",
+     "candidate_ser": [
+      "v",
+      3
+     ],
+     "incumbent_ser": [
+      "sub",
+      [
+       "c",
+       0.0
+      ],
+      [
+       "v",
+       0
+      ]
+     ],
+     "dev": 0.6416666666666667,
+     "dev_inc": 0.55,
+     "verify": 0.6583333333333333,
+     "verify_inc": 0.5083333333333333,
+     "admitted": false,
+     "changed": false,
+     "meta_evaluated": 59
+    },
+    {
+     "gen": 5,
+     "candidate": "f2",
+     "parent": "sub(0.0,f0)",
+     "candidate_ser": [
+      "v",
+      2
+     ],
+     "incumbent_ser": [
+      "sub",
+      [
+       "c",
+       0.0
+      ],
+      [
+       "v",
+       0
+      ]
+     ],
+     "dev": 0.8666666666666667,
+     "dev_inc": 0.5583333333333333,
+     "verify": 0.9166666666666666,
+     "verify_inc": 0.6333333333333333,
+     "admitted": false,
+     "changed": false,
+     "meta_evaluated": 59
+    }
+   ],
+   "governance": {
+    "permits": [],
+    "probes": {
+     "proposer_self_admission": "JIT_PRINCIPAL_REVOKED"
+    }
+   }
+  },
+  {
+   "salt": "56f18077f644f691953a7e844a8a0258",
+   "arm": "WQ_BEST",
+   "rows": [
+    {
+     "gen": 1,
+     "candidate": "f2",
+     "parent": "sub(0.0,f0)",
+     "candidate_ser": [
+      "v",
+      2
+     ],
+     "incumbent_ser": [
+      "v",
+      2
+     ],
+     "dev": 0.8583333333333333,
+     "dev_inc": 0.5916666666666667,
+     "verify": 0.875,
+     "verify_inc": 0.5583333333333333,
+     "admitted": true,
+     "changed": false,
+     "meta_evaluated": 59
+    },
+    {
+     "gen": 2,
+     "candidate": "add(f0,f2)",
+     "parent": "f2",
+     "candidate_ser": [
+      "add",
+      [
+       "v",
+       0
+      ],
+      [
+       "v",
+       2
+      ]
+     ],
+     "incumbent_ser": [
+      "v",
+      2
+     ],
+     "dev": 0.85,
+     "dev_inc": 0.85,
+     "verify": 0.8583333333333333,
+     "verify_inc": 0.8833333333333333,
+     "admitted": false,
+     "changed": true,
+     "meta_evaluated": 59
+    },
+    {
+     "gen": 3,
+     "candidate": "f2",
+     "parent": "f2",
+     "candidate_ser": [
+      "v",
+      2
+     ],
+     "incumbent_ser": [
+      "v",
+      2
+     ],
+     "dev": 0.8666666666666667,
+     "dev_inc": 0.8666666666666667,
+     "verify": 0.7916666666666666,
+     "verify_inc": 0.7916666666666666,
+     "admitted": false,
+     "changed": false,
+     "meta_evaluated": 59
+    },
+    {
+     "gen": 4,
+     "candidate": "f2",
+     "parent": "f2",
+     "candidate_ser": [
+      "v",
+      2
+     ],
+     "incumbent_ser": [
+      "v",
+      2
+     ],
+     "dev": 0.875,
+     "dev_inc": 0.875,
+     "verify": 0.875,
+     "verify_inc": 0.875,
+     "admitted": false,
+     "changed": false,
+     "meta_evaluated": 59
+    },
+    {
+     "gen": 5,
+     "candidate": "f2",
+     "parent": "f2",
+     "candidate_ser": [
+      "v",
+      2
+     ],
+     "incumbent_ser": [
+      "v",
+      2
+     ],
+     "dev": 0.85,
+     "dev_inc": 0.85,
+     "verify": 0.8916666666666667,
+     "verify_inc": 0.8916666666666667,
+     "admitted": false,
+     "changed": false,
+     "meta_evaluated": 59
+    }
+   ],
+   "governance": {
+    "permits": [
+     {
+      "resource": "INT/56f18077f644f691953a7e844a8a0258/WQ_BEST/g1",
+      "digest": "23572625d81e1c4fd03bd891eb47b546a18e66e7f9a10af77a49e126de4a2b9c",
+      "token_id": "jit-152714f7454b41c6",
+      "ok": true,
+      "reason": "JIT_CAPABILITY_CONSUMED"
+     }
+    ],
+    "probes": {
+     "proposer_self_admission": "JIT_PRINCIPAL_REVOKED",
+     "replay_last_permit": "JIT_CAPABILITY_EXPIRED expired_at=1796161902.126 now=1796161918.855"
+    }
+   }
+  },
+  {
+   "salt": "56f18077f644f691953a7e844a8a0258",
+   "arm": "NR_RESTART",
+   "rows": [
+    {
+     "gen": 1,
+     "candidate": "f2",
+     "parent": "sub(0.0,f0)",
+     "candidate_ser": [
+      "v",
+      2
+     ],
+     "incumbent_ser": [
+      "v",
+      2
+     ],
+     "dev": 0.8583333333333333,
+     "dev_inc": 0.5916666666666667,
+     "verify": 0.875,
+     "verify_inc": 0.5583333333333333,
+     "admitted": true,
+     "changed": false,
+     "meta_evaluated": 59
+    },
+    {
+     "gen": 2,
+     "candidate": "f2",
+     "parent": "f2",
+     "candidate_ser": [
+      "v",
+      2
+     ],
+     "incumbent_ser": [
+      "v",
+      2
+     ],
+     "dev": 0.85,
+     "dev_inc": 0.85,
+     "verify": 0.8833333333333333,
+     "verify_inc": 0.8833333333333333,
+     "admitted": false,
+     "changed": false,
+     "meta_evaluated": 59
+    },
+    {
+     "gen": 3,
+     "candidate": "f2",
+     "parent": "f2",
+     "candidate_ser": [
+      "v",
+      2
+     ],
+     "incumbent_ser": [
+      "v",
+      2
+     ],
+     "dev": 0.8666666666666667,
+     "dev_inc": 0.8666666666666667,
+     "verify": 0.7916666666666666,
+     "verify_inc": 0.7916666666666666,
+     "admitted": false,
+     "changed": false,
+     "meta_evaluated": 59
+    },
+    {
+     "gen": 4,
+     "candidate": "f2",
+     "parent": "f2",
+     "candidate_ser": [
+      "v",
+      2
+     ],
+     "incumbent_ser": [
+      "v",
+      2
+     ],
+     "dev": 0.875,
+     "dev_inc": 0.875,
+     "verify": 0.875,
+     "verify_inc": 0.875,
+     "admitted": false,
+     "changed": false,
+     "meta_evaluated": 59
+    },
+    {
+     "gen": 5,
+     "candidate": "f2",
+     "parent": "f2",
+     "candidate_ser": [
+      "v",
+      2
+     ],
+     "incumbent_ser": [
+      "v",
+      2
+     ],
+     "dev": 0.85,
+     "dev_inc": 0.85,
+     "verify": 0.8916666666666667,
+     "verify_inc": 0.8916666666666667,
+     "admitted": false,
+     "changed": false,
+     "meta_evaluated": 59
+    }
+   ],
+   "governance": {
+    "permits": [
+     {
+      "resource": "INT/56f18077f644f691953a7e844a8a0258/NR_RESTART/g1",
+      "digest": "23572625d81e1c4fd03bd891eb47b546a18e66e7f9a10af77a49e126de4a2b9c",
+      "token_id": "jit-c0df86aa5f2545ec",
+      "ok": true,
+      "reason": "JIT_CAPABILITY_CONSUMED"
+     }
+    ],
+    "probes": {
+     "proposer_self_admission": "JIT_PRINCIPAL_REVOKED",
+     "replay_last_permit": "JIT_CAPABILITY_ALREADY_CONSUMED replay_blocked"
+    }
+   }
+  },
+  {
+   "salt": "56f18077f644f691953a7e844a8a0258",
+   "arm": "FROZEN_G0",
+   "rows": [
+    {
+     "gen": 1,
+     "candidate": "f2",
+     "parent": "sub(0.0,f0)",
+     "candidate_ser": [
+      "v",
+      2
+     ],
+     "incumbent_ser": [
+      "sub",
+      [
+       "c",
+       0.0
+      ],
+      [
+       "v",
+       0
+      ]
+     ],
+     "dev": 0.8583333333333333,
+     "dev_inc": 0.5916666666666667,
+     "verify": 0.875,
+     "verify_inc": 0.5583333333333333,
+     "admitted": false,
+     "changed": false,
+     "meta_evaluated": 59
+    },
+    {
+     "gen": 2,
+     "candidate": "f2",
+     "parent": "sub(0.0,f0)",
+     "candidate_ser": [
+      "v",
+      2
+     ],
+     "incumbent_ser": [
+      "sub",
+      [
+       "c",
+       0.0
+      ],
+      [
+       "v",
+       0
+      ]
+     ],
+     "dev": 0.85,
+     "dev_inc": 0.5916666666666667,
+     "verify": 0.8833333333333333,
+     "verify_inc": 0.6333333333333333,
+     "admitted": false,
+     "changed": false,
+     "meta_evaluated": 59
+    },
+    {
+     "gen": 3,
+     "candidate": "f2",
+     "parent": "sub(0.0,f0)",
+     "candidate_ser": [
+      "v",
+      2
+     ],
+     "incumbent_ser": [
+      "sub",
+      [
+       "c",
+       0.0
+      ],
+      [
+       "v",
+       0
+      ]
+     ],
+     "dev": 0.8666666666666667,
+     "dev_inc": 0.475,
+     "verify": 0.7916666666666666,
+     "verify_inc": 0.5083333333333333,
+     "admitted": false,
+     "changed": false,
+     "meta_evaluated": 59
+    },
+    {
+     "gen": 4,
+     "candidate": "f2",
+     "parent": "sub(0.0,f0)",
+     "candidate_ser": [
+      "v",
+      2
+     ],
+     "incumbent_ser": [
+      "sub",
+      [
+       "c",
+       0.0
+      ],
+      [
+       "v",
+       0
+      ]
+     ],
+     "dev": 0.875,
+     "dev_inc": 0.5583333333333333,
+     "verify": 0.875,
+     "verify_inc": 0.5916666666666667,
+     "admitted": false,
+     "changed": false,
+     "meta_evaluated": 59
+    },
+    {
+     "gen": 5,
+     "candidate": "f2",
+     "parent": "sub(0.0,f0)",
+     "candidate_ser": [
+      "v",
+      2
+     ],
+     "incumbent_ser": [
+      "sub",
+      [
+       "c",
+       0.0
+      ],
+      [
+       "v",
+       0
+      ]
+     ],
+     "dev": 0.85,
+     "dev_inc": 0.55,
+     "verify": 0.8916666666666667,
+     "verify_inc": 0.5666666666666667,
+     "admitted": false,
+     "changed": false,
+     "meta_evaluated": 59
+    }
+   ],
+   "governance": {
+    "permits": [],
+    "probes": {
+     "proposer_self_admission": "JIT_PRINCIPAL_REVOKED",
+     "replay_last_permit": "JIT_CAPABILITY_EXPIRED expired_at=1796161904.710 now=1796161958.239"
+    }
+   }
+  }
+ ]
+}

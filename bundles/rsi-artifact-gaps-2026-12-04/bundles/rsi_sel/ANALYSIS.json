@@ -1,0 +1,130 @@
+{
+ "schema": "cain42.rsi_sel.analysis.v1",
+ "study": "RSI-SEL-1",
+ "generated_at": "2026-12-04T13:21:35.957265Z",
+ "cells": {
+  "12|RANDOM": {
+   "mean_final": 2.4
+  },
+  "12|DEV": {
+   "mean_final": 2.3
+  },
+  "12|HELDOUT": {
+   "mean_final": 3.05
+  },
+  "12|PAIRED": {
+   "mean_final": 3.3
+  },
+  "12|VOI": {
+   "mean_final": 2.95
+  },
+  "12|ORACLE": {
+   "mean_final": 8.35
+  },
+  "24|RANDOM": {
+   "mean_final": 3
+  },
+  "24|DEV": {
+   "mean_final": 2.6
+  },
+  "24|HELDOUT": {
+   "mean_final": 4.4
+  },
+  "24|PAIRED": {
+   "mean_final": 4.25
+  },
+  "24|VOI": {
+   "mean_final": 3.9
+  },
+  "24|ORACLE": {
+   "mean_final": 9.25
+  }
+ },
+ "hypotheses": {
+  "H1_heldout_vs_random": {
+   "mean_diff": 1.4,
+   "wins": 13,
+   "losses": 3,
+   "n": 16,
+   "sign_p_one_sided": 0.01063538
+  },
+  "H2_paired_vs_dev": {
+   "mean_diff": 1.65,
+   "wins": 15,
+   "losses": 2,
+   "n": 17,
+   "sign_p_one_sided": 0.00117493
+  },
+  "H3_voi_vs_random": {
+   "mean_diff": 0.9,
+   "wins": 9,
+   "losses": 4,
+   "n": 13,
+   "sign_p_one_sided": 0.13342285
+  },
+  "H4_heldout_vs_dev": {
+   "mean_diff": 1.8,
+   "wins": 14,
+   "losses": 3,
+   "n": 17,
+   "sign_p_one_sided": 0.00636292
+  },
+  "H5_oracle_bound": {
+   "violations": []
+  },
+  "H6_any_beats_random": {
+   "DEV": {
+    "mean_diff": -0.4,
+    "wins": 7,
+    "losses": 8,
+    "n": 15,
+    "sign_p_one_sided": 0.69638062
+   },
+   "HELDOUT": {
+    "mean_diff": 1.4,
+    "wins": 13,
+    "losses": 3,
+    "n": 16,
+    "sign_p_one_sided": 0.01063538
+   },
+   "PAIRED": {
+    "mean_diff": 1.25,
+    "wins": 13,
+    "losses": 2,
+    "n": 15,
+    "sign_p_one_sided": 0.00369263
+   },
+   "VOI": {
+    "mean_diff": 0.9,
+    "wins": 9,
+    "losses": 4,
+    "n": 13,
+    "sign_p_one_sided": 0.13342285
+   },
+   "ORACLE": {
+    "mean_diff": 6.25,
+    "wins": 20,
+    "losses": 0,
+    "n": 20,
+    "sign_p_one_sided": 9.5e-07
+   }
+  }
+ },
+ "verdicts": {
+  "H1_heldout_beats_random": "SUPPORTED",
+  "H2_paired_beats_dev": "SUPPORTED",
+  "H3_voi_beats_random": "NOT_SUPPORTED",
+  "H4_heldout_beats_dev": "SUPPORTED",
+  "H5_oracle_bound": "SUPPORTED",
+  "H6_any_selector_beats_random": "SUPPORTED"
+ },
+ "rows": 720,
+ "counts": {
+  "campaigns": 40,
+  "generation_rows": 720,
+  "sealed_evaluations": 8640,
+  "arms": 6,
+  "K": 4
+ },
+ "limit": "Constructed permutation substrate; K=4 matched admission; same team; 0 external attestations."
+}

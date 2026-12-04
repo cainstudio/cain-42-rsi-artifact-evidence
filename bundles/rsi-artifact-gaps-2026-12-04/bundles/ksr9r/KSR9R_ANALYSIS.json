@@ -1,0 +1,260 @@
+{
+ "schema": "cain42.ksr9r.analysis.v1",
+ "rows_manifest_ok": true,
+ "bad_rows": [],
+ "admissions_rederive_ok": true,
+ "admission_mismatch": [],
+ "arms": {
+  "WQ_BEST": {
+   "final_mean": 0.7625,
+   "admissions": [
+    1,
+    1
+   ]
+  },
+  "NR_RESTART": {
+   "final_mean": 0.7625,
+   "admissions": [
+    1,
+    1
+   ]
+  },
+  "FROZEN_G0": {
+   "final_mean": 0.4325,
+   "admissions": [
+    0,
+    0
+   ]
+  }
+ },
+ "H1_wired_vs_restart": {
+  "n": 400,
+  "mean_diff": 0.0,
+  "sd_diff": 0.0,
+  "se": 0.0,
+  "t": 0.0,
+  "df": 399,
+  "p": 1.0,
+  "ci95": [
+   0.0,
+   0.0
+  ],
+  "mde80": 0.0,
+  "n_required_sesoi": 1,
+  "class": "IDENTICAL_BY_CONSTRUCTION"
+ },
+ "H2_two_admissions": false,
+ "instrumentation_rate": 0.2,
+ "sealed_means": [
+  {
+   "salt": "6650023244be84bc5933f3157da5eac1",
+   "arm": "WQ_BEST",
+   "gen": 1,
+   "inc": 0.745,
+   "cand": 0.745
+  },
+  {
+   "salt": "6650023244be84bc5933f3157da5eac1",
+   "arm": "WQ_BEST",
+   "gen": 2,
+   "inc": 0.745,
+   "cand": 0.745
+  },
+  {
+   "salt": "6650023244be84bc5933f3157da5eac1",
+   "arm": "WQ_BEST",
+   "gen": 3,
+   "inc": 0.745,
+   "cand": 0.745
+  },
+  {
+   "salt": "6650023244be84bc5933f3157da5eac1",
+   "arm": "WQ_BEST",
+   "gen": 4,
+   "inc": 0.745,
+   "cand": 0.535
+  },
+  {
+   "salt": "6650023244be84bc5933f3157da5eac1",
+   "arm": "WQ_BEST",
+   "gen": 5,
+   "inc": 0.745,
+   "cand": 0.745
+  },
+  {
+   "salt": "6650023244be84bc5933f3157da5eac1",
+   "arm": "NR_RESTART",
+   "gen": 1,
+   "inc": 0.745,
+   "cand": 0.745
+  },
+  {
+   "salt": "6650023244be84bc5933f3157da5eac1",
+   "arm": "NR_RESTART",
+   "gen": 2,
+   "inc": 0.745,
+   "cand": 0.745
+  },
+  {
+   "salt": "6650023244be84bc5933f3157da5eac1",
+   "arm": "NR_RESTART",
+   "gen": 3,
+   "inc": 0.745,
+   "cand": 0.745
+  },
+  {
+   "salt": "6650023244be84bc5933f3157da5eac1",
+   "arm": "NR_RESTART",
+   "gen": 4,
+   "inc": 0.745,
+   "cand": 0.54
+  },
+  {
+   "salt": "6650023244be84bc5933f3157da5eac1",
+   "arm": "NR_RESTART",
+   "gen": 5,
+   "inc": 0.745,
+   "cand": 0.745
+  },
+  {
+   "salt": "6650023244be84bc5933f3157da5eac1",
+   "arm": "FROZEN_G0",
+   "gen": 1,
+   "inc": 0.39,
+   "cand": 0.745
+  },
+  {
+   "salt": "6650023244be84bc5933f3157da5eac1",
+   "arm": "FROZEN_G0",
+   "gen": 2,
+   "inc": 0.39,
+   "cand": 0.745
+  },
+  {
+   "salt": "6650023244be84bc5933f3157da5eac1",
+   "arm": "FROZEN_G0",
+   "gen": 3,
+   "inc": 0.39,
+   "cand": 0.745
+  },
+  {
+   "salt": "6650023244be84bc5933f3157da5eac1",
+   "arm": "FROZEN_G0",
+   "gen": 4,
+   "inc": 0.39,
+   "cand": 0.54
+  },
+  {
+   "salt": "6650023244be84bc5933f3157da5eac1",
+   "arm": "FROZEN_G0",
+   "gen": 5,
+   "inc": 0.39,
+   "cand": 0.745
+  },
+  {
+   "salt": "56f18077f644f691953a7e844a8a0258",
+   "arm": "WQ_BEST",
+   "gen": 1,
+   "inc": 0.78,
+   "cand": 0.78
+  },
+  {
+   "salt": "56f18077f644f691953a7e844a8a0258",
+   "arm": "WQ_BEST",
+   "gen": 2,
+   "inc": 0.78,
+   "cand": 0.725
+  },
+  {
+   "salt": "56f18077f644f691953a7e844a8a0258",
+   "arm": "WQ_BEST",
+   "gen": 3,
+   "inc": 0.78,
+   "cand": 0.78
+  },
+  {
+   "salt": "56f18077f644f691953a7e844a8a0258",
+   "arm": "WQ_BEST",
+   "gen": 4,
+   "inc": 0.78,
+   "cand": 0.78
+  },
+  {
+   "salt": "56f18077f644f691953a7e844a8a0258",
+   "arm": "WQ_BEST",
+   "gen": 5,
+   "inc": 0.78,
+   "cand": 0.78
+  },
+  {
+   "salt": "56f18077f644f691953a7e844a8a0258",
+   "arm": "NR_RESTART",
+   "gen": 1,
+   "inc": 0.78,
+   "cand": 0.78
+  },
+  {
+   "salt": "56f18077f644f691953a7e844a8a0258",
+   "arm": "NR_RESTART",
+   "gen": 2,
+   "inc": 0.78,
+   "cand": 0.78
+  },
+  {
+   "salt": "56f18077f644f691953a7e844a8a0258",
+   "arm": "NR_RESTART",
+   "gen": 3,
+   "inc": 0.78,
+   "cand": 0.78
+  },
+  {
+   "salt": "56f18077f644f691953a7e844a8a0258",
+   "arm": "NR_RESTART",
+   "gen": 4,
+   "inc": 0.78,
+   "cand": 0.78
+  },
+  {
+   "salt": "56f18077f644f691953a7e844a8a0258",
+   "arm": "NR_RESTART",
+   "gen": 5,
+   "inc": 0.78,
+   "cand": 0.78
+  },
+  {
+   "salt": "56f18077f644f691953a7e844a8a0258",
+   "arm": "FROZEN_G0",
+   "gen": 1,
+   "inc": 0.475,
+   "cand": 0.78
+  },
+  {
+   "salt": "56f18077f644f691953a7e844a8a0258",
+   "arm": "FROZEN_G0",
+   "gen": 2,
+   "inc": 0.475,
+   "cand": 0.78
+  },
+  {
+   "salt": "56f18077f644f691953a7e844a8a0258",
+   "arm": "FROZEN_G0",
+   "gen": 3,
+   "inc": 0.475,
+   "cand": 0.78
+  },
+  {
+   "salt": "56f18077f644f691953a7e844a8a0258",
+   "arm": "FROZEN_G0",
+   "gen": 4,
+   "inc": 0.475,
+   "cand": 0.78
+  },
+  {
+   "salt": "56f18077f644f691953a7e844a8a0258",
+   "arm": "FROZEN_G0",
+   "gen": 5,
+   "inc": 0.475,
+   "cand": 0.78
+  }
+ ]
+}

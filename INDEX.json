@@ -1,0 +1,13 @@
+{
+ "schema": "cain42.record_level_evidence.index.v1",
+ "repo": "cain-42-rsi-artifact-evidence",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "bundles": [
+  {
+   "bundle": "rsi-artifact-gaps-2026-12-04",
+   "merkle_root": "f0f98f033b548a88090ecb541f03636dceb6b1a98556531a8b620a299a3c45c2",
+   "files": 62,
+   "verifier": "verify_artifact_gaps.py"
+  }
+ ]
+}

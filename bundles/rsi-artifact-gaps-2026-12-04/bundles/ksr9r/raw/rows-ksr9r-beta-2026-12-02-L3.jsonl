@@ -1,0 +1,8 @@
+{"salt": "ksr9r-beta-2026-12-02", "L": 3, "deep": false, "arm": "FROZEN", "generation": 0, "weights": [1.0, 0.5, 0.2, 0.0], "admitted": false, "budget": 64, "candidates": 24}
+{"salt": "ksr9r-beta-2026-12-02", "L": 3, "deep": false, "arm": "FROZEN", "generation": 1, "weights": [1.0, 0.5, 0.2, 0.0], "admitted": false, "budget": 64, "candidates": 24}
+{"salt": "ksr9r-beta-2026-12-02", "L": 3, "deep": false, "arm": "WQ", "generation": 0, "weights": [0.334, 0.386, 0.869, 0.68], "admitted": true, "budget": 64, "candidates": 24}
+{"salt": "ksr9r-beta-2026-12-02", "L": 3, "deep": false, "arm": "WQ", "generation": 1, "weights": [0.082, 0.053, 0.054, 0.744], "admitted": true, "budget": 64, "candidates": 24}
+{"salt": "ksr9r-beta-2026-12-02", "L": 3, "deep": false, "arm": "RESTART", "generation": 0, "weights": [0.034, 0.425, 0.729, 0.266], "admitted": false, "budget": 64, "candidates": 24}
+{"salt": "ksr9r-beta-2026-12-02", "L": 3, "deep": false, "arm": "RESTART", "generation": 1, "weights": [0.57, 0.495, 0.887, 0.13], "admitted": false, "budget": 64, "candidates": 24}
+{"salt": "ksr9r-beta-2026-12-02", "L": 3, "deep": false, "arm": "RANDOM", "generation": 0, "weights": [0.903, 0.708, 0.956, 0.593], "admitted": false, "budget": 64, "candidates": 24}
+{"salt": "ksr9r-beta-2026-12-02", "L": 3, "deep": false, "arm": "RANDOM", "generation": 1, "weights": [0.325, 0.242, 0.204, 0.771], "admitted": false, "budget": 64, "candidates": 24}

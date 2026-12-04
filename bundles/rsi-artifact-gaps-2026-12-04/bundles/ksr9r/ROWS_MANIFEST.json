@@ -1,0 +1,187 @@
+{
+ "schema": "cain42.ksr9r.rows-manifest.v1",
+ "at": "2026-12-01T21:52:38Z",
+ "rows": [
+  {
+   "salt": "6650023244be84bc5933f3157da5eac1",
+   "arm": "WQ_BEST",
+   "gen": 1,
+   "sha256": "dc4dd4a60b6fdff132edb8d09e342f9039a800c9f79b4c57100f81b638ff16bb"
+  },
+  {
+   "salt": "6650023244be84bc5933f3157da5eac1",
+   "arm": "WQ_BEST",
+   "gen": 2,
+   "sha256": "fce4880e4b902606efd5430f6edcb7ac1ef631cbd11014931adb2d73e22b44a9"
+  },
+  {
+   "salt": "6650023244be84bc5933f3157da5eac1",
+   "arm": "WQ_BEST",
+   "gen": 3,
+   "sha256": "70e71381eeac913164c57ba49ed1540980b97c7a6362427b60de3fea23b802be"
+  },
+  {
+   "salt": "6650023244be84bc5933f3157da5eac1",
+   "arm": "WQ_BEST",
+   "gen": 4,
+   "sha256": "1416da2526b19f1f0e71cf8b060f45770f38aee565ff16fe281d0634d6e1c228"
+  },
+  {
+   "salt": "6650023244be84bc5933f3157da5eac1",
+   "arm": "WQ_BEST",
+   "gen": 5,
+   "sha256": "7161ee5adc5a43cb3ccd2bc727e1af237427585ffeef3ce3ad92456f683433e0"
+  },
+  {
+   "salt": "6650023244be84bc5933f3157da5eac1",
+   "arm": "NR_RESTART",
+   "gen": 1,
+   "sha256": "dc4dd4a60b6fdff132edb8d09e342f9039a800c9f79b4c57100f81b638ff16bb"
+  },
+  {
+   "salt": "6650023244be84bc5933f3157da5eac1",
+   "arm": "NR_RESTART",
+   "gen": 2,
+   "sha256": "fce4880e4b902606efd5430f6edcb7ac1ef631cbd11014931adb2d73e22b44a9"
+  },
+  {
+   "salt": "6650023244be84bc5933f3157da5eac1",
+   "arm": "NR_RESTART",
+   "gen": 3,
+   "sha256": "70e71381eeac913164c57ba49ed1540980b97c7a6362427b60de3fea23b802be"
+  },
+  {
+   "salt": "6650023244be84bc5933f3157da5eac1",
+   "arm": "NR_RESTART",
+   "gen": 4,
+   "sha256": "1175aee3c1bc904f70b4700a9e1bf35b5109bdf975de10fdd2c9cfb28ed2fa25"
+  },
+  {
+   "salt": "6650023244be84bc5933f3157da5eac1",
+   "arm": "NR_RESTART",
+   "gen": 5,
+   "sha256": "7161ee5adc5a43cb3ccd2bc727e1af237427585ffeef3ce3ad92456f683433e0"
+  },
+  {
+   "salt": "6650023244be84bc5933f3157da5eac1",
+   "arm": "FROZEN_G0",
+   "gen": 1,
+   "sha256": "6bfe7dd4b5b04d0d995bb96becdb6b79fc22246da9f9452c7d8d73a4282031b6"
+  },
+  {
+   "salt": "6650023244be84bc5933f3157da5eac1",
+   "arm": "FROZEN_G0",
+   "gen": 2,
+   "sha256": "14ba964f877f9c5c771372ed38d05bccaf2a879ca41b36101ace8ceb0a7dc696"
+  },
+  {
+   "salt": "6650023244be84bc5933f3157da5eac1",
+   "arm": "FROZEN_G0",
+   "gen": 3,
+   "sha256": "84cd13ee0345157fc9e41faadd93519746a6248bbf757e886bb88aa54b6554e4"
+  },
+  {
+   "salt": "6650023244be84bc5933f3157da5eac1",
+   "arm": "FROZEN_G0",
+   "gen": 4,
+   "sha256": "3b67d8de13b036f3fd1538a618b49bb0d23a5e14e1bb7b8244dfb6cc01337b11"
+  },
+  {
+   "salt": "6650023244be84bc5933f3157da5eac1",
+   "arm": "FROZEN_G0",
+   "gen": 5,
+   "sha256": "d1a660da7eb7727bb4ad656d657a067cee744937d1acc17b235982489e15f1ae"
+  },
+  {
+   "salt": "56f18077f644f691953a7e844a8a0258",
+   "arm": "WQ_BEST",
+   "gen": 1,
+   "sha256": "3be822588cb442f8202844425fa379f39d4c2a95ecc58e28506fa207c14b28a1"
+  },
+  {
+   "salt": "56f18077f644f691953a7e844a8a0258",
+   "arm": "WQ_BEST",
+   "gen": 2,
+   "sha256": "c899de9b30827a374d3d8e3c15374090e6e6ada8ba7e72dfec9e56246806f736"
+  },
+  {
+   "salt": "56f18077f644f691953a7e844a8a0258",
+   "arm": "WQ_BEST",
+   "gen": 3,
+   "sha256": "e00c90c8dc8e87fbd8ba8601c435e6ddd28834757ae3fbf12b93b02627e8e273"
+  },
+  {
+   "salt": "56f18077f644f691953a7e844a8a0258",
+   "arm": "WQ_BEST",
+   "gen": 4,
+   "sha256": "969ea74653917978b508d68dcc7e91175c6bd51a6b2eb8a7f6d688841cd23ecb"
+  },
+  {
+   "salt": "56f18077f644f691953a7e844a8a0258",
+   "arm": "WQ_BEST",
+   "gen": 5,
+   "sha256": "26f00d04307e634a4631e19a9f46b2ade0d9cde479f747aa2b26381ce1c22585"
+  },
+  {
+   "salt": "56f18077f644f691953a7e844a8a0258",
+   "arm": "NR_RESTART",
+   "gen": 1,
+   "sha256": "3be822588cb442f8202844425fa379f39d4c2a95ecc58e28506fa207c14b28a1"
+  },
+  {
+   "salt": "56f18077f644f691953a7e844a8a0258",
+   "arm": "NR_RESTART",
+   "gen": 2,
+   "sha256": "edd16b63339bc517c3e8074c44dd03d7ae64b86b7d806d900a705c9cb06e30e3"
+  },
+  {
+   "salt": "56f18077f644f691953a7e844a8a0258",
+   "arm": "NR_RESTART",
+   "gen": 3,
+   "sha256": "e00c90c8dc8e87fbd8ba8601c435e6ddd28834757ae3fbf12b93b02627e8e273"
+  },
+  {
+   "salt": "56f18077f644f691953a7e844a8a0258",
+   "arm": "NR_RESTART",
+   "gen": 4,
+   "sha256": "969ea74653917978b508d68dcc7e91175c6bd51a6b2eb8a7f6d688841cd23ecb"
+  },
+  {
+   "salt": "56f18077f644f691953a7e844a8a0258",
+   "arm": "NR_RESTART",
+   "gen": 5,
+   "sha256": "26f00d04307e634a4631e19a9f46b2ade0d9cde479f747aa2b26381ce1c22585"
+  },
+  {
+   "salt": "56f18077f644f691953a7e844a8a0258",
+   "arm": "FROZEN_G0",
+   "gen": 1,
+   "sha256": "66fbdd664721232a10069dfa707d1b429d1d8bf0c1c2e4f18a5842fd49a4c933"
+  },
+  {
+   "salt": "56f18077f644f691953a7e844a8a0258",
+   "arm": "FROZEN_G0",
+   "gen": 2,
+   "sha256": "04539d86d56d1cab1c79eb662a9f95957023cba79b61588d40ce5e71b5ca158d"
+  },
+  {
+   "salt": "56f18077f644f691953a7e844a8a0258",
+   "arm": "FROZEN_G0",
+   "gen": 3,
+   "sha256": "a495fd1ea03a1094030980790acc531167985ac108d75df62b0f40b93dd9bb8e"
+  },
+  {
+   "salt": "56f18077f644f691953a7e844a8a0258",
+   "arm": "FROZEN_G0",
+   "gen": 4,
+   "sha256": "305a4bbf1d96d673a6eb326416560bf3dfde9f33b360a0cde24467f901cecc36"
+  },
+  {
+   "salt": "56f18077f644f691953a7e844a8a0258",
+   "arm": "FROZEN_G0",
+   "gen": 5,
+   "sha256": "5aead4f4bd132c88cd203a3a18e1ba1e80902341b30e6cdf7a55cb4dccb845e2"
+  }
+ ],
+ "merkle": "ee873cbcb51ad2c03af457f0da4865230a996418f5331e7b05456f9832a08f41"
+}

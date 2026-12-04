@@ -1,0 +1,60 @@
+{
+ "schema": "cain42.rsi_sel.summary.v1",
+ "cells": {
+  "12|RANDOM": {
+   "mean": 2.3333,
+   "n": 60
+  },
+  "12|DEV": {
+   "mean": 2.1167,
+   "n": 60
+  },
+  "12|HELDOUT": {
+   "mean": 2.7167,
+   "n": 60
+  },
+  "12|PAIRED": {
+   "mean": 3.0167,
+   "n": 60
+  },
+  "12|VOI": {
+   "mean": 2.7,
+   "n": 60
+  },
+  "12|ORACLE": {
+   "mean": 7.7167,
+   "n": 60
+  },
+  "24|RANDOM": {
+   "mean": 2.6667,
+   "n": 60
+  },
+  "24|DEV": {
+   "mean": 2.2667,
+   "n": 60
+  },
+  "24|HELDOUT": {
+   "mean": 3.45,
+   "n": 60
+  },
+  "24|PAIRED": {
+   "mean": 3.5167,
+   "n": 60
+  },
+  "24|VOI": {
+   "mean": 3.1667,
+   "n": 60
+  },
+  "24|ORACLE": {
+   "mean": 8.1167,
+   "n": 60
+  }
+ },
+ "rows": 720,
+ "campaigns": 40,
+ "arms": 6,
+ "gens": 3,
+ "K": 4,
+ "POOL": 32,
+ "wall_s": 109.01
+}
